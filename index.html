@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedAll - Stop Food Waste, End Hunger</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <h1>Feed<span>All</span></h1>
+            </div>
+            <p class="tagline">No Food Waste • No Hunger</p>
+        </div>
+    </header>
+
+    <!-- ========== LOGIN/SIGNUP BUTTONS ========== -->
+    <div class="auth-buttons">
+        <div class="container">
+            <button class="auth-btn login-btn">
+                <i class="fas fa-sign-in-alt"></i> Login
+            </button>
+            <button class="auth-btn signup-btn">
+                <i class="fas fa-user-plus"></i> Sign Up
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="nav-link active">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="#how-it-works" class="nav-link">
+                <i class="fas fa-cogs"></i> How It Works
+            </a>
+            <a href="#donate" class="nav-link">
+                <i class="fas fa-hand-holding-heart"></i> Donate Food
+            </a>
+            <a href="#volunteer" class="nav-link">
+                <i class="fas fa-users"></i> Volunteer
+            </a>
+            <a href="#contact" class="nav-link">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Have Extra Food? Donate It!</h2>
+                <p class="hero-text">Leftover food from weddings, parties, or events?<br>Don't waste it - let it feed someone in need</p>
+                
+                <div class="hero-buttons">
+                    <!-- DONOR BUTTON -->
+                    <div class="role-card donor-card">
+                        <div class="role-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>I Have Food to Donate</h3>
+                        <p>Have leftover food from an event? Upload details here</p>
+                        <button class="btn btn-donor" onclick="openDonorForm()">
+                            <i class="fas fa-upload"></i> Upload Food
+                        </button>
+                    </div>
+                    
+                    <!-- VOLUNTEER BUTTON -->
+                    <div class="role-card volunteer-card">
+                        <div class="role-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>I Want to Help</h3>
+                        <p>Join our team to collect and deliver food to the needy</p>
+                        <button class="btn btn-volunteer" onclick="openVolunteerLoginModal()">
+                            <i class="fas fa-sign-in-alt"></i> Volunteer Login
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="steps-section" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works in 3 Steps</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Upload Food Details</h3>
+                        <p>Donor uploads food photo and details on our platform</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>We Assign Volunteer</h3>
+                        <p>Our team assigns nearest volunteer for pickup</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Food Delivered</h3>
+                        <p>Food safely delivered to hungry people and shelters</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DONATE SECTION ========== -->
+    <section class="donate-section" id="donate">
+        <div class="container">
+            <h2 class="section-title">How to Donate Food?</h2>
+            <div class="donate-info">
+                <div class="donate-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>On Website/App</h3>
+                    <p>Upload photo and fill details directly</p>
+                </div>
+                
+                <div class="donate-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Via WhatsApp</h3>
+                    <p>Send photo on WhatsApp, we'll call you</p>
+                </div>
+                
+                <div class="donate-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Directly</h3>
+                    <p>Call our helpline to inform about food</p>
+                </div>
+            </div>
+            
+            <div class="donate-cta">
+                <button class="btn btn-large btn-donor" onclick="openDonorForm()">
+                    <i class="fas fa-utensils"></i> Upload Food Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VOLUNTEER SECTION ========== -->
+    <section class="volunteer-section" id="volunteer">
+        <div class="container">
+            <h2 class="section-title">Become a Volunteer</h2>
+            <div class="volunteer-info">
+                <div class="volunteer-card">
+                    <i class="fas fa-tasks"></i>
+                    <h3>View Available Pickups</h3>
+                    <p>Login to see food pickups in your area</p>
+                </div>
+                
+                <div class="volunteer-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Accept Pickup Task</h3>
+                    <p>Accept task and collect food from donor</p>
+                </div>
+                
+                <div class="volunteer-card">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Complete Delivery</h3>
+                    <p>Deliver food and upload proof photo</p>
+                </div>
+            </div>
+            
+            <div class="volunteer-cta">
+                <button class="btn btn-large btn-volunteer" onclick="openVolunteerLoginModal()">
+                    <i class="fas fa-sign-in-alt"></i> Login to Volunteer Portal
+                </button>
+                <p class="note">Already a volunteer? Login above. Not a volunteer yet? 
+                    <a href="#" onclick="showSignupModalForVolunteer()" style="color: #2196F3; text-decoration: underline;">
+                        Sign up as volunteer first
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-method">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <a href="tel:+9152475941">+91 9152475941</a>
+                    <p>24x7 Helpline</p>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/9152475941">+91 9152475941</a>
+                    <p>Fast Response</p>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <a href="mailto:help@feedall.org">help@feedall.org</a>
+                    <p>24 Hours Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3><i class="fas fa-utensils"></i> FeedAll</h3>
+                    <p>Making India hunger-free,<br>one meal at a time</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#donate">Donate Food</a>
+                    <a href="#volunteer">Volunteer</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-address">
+                    <h4>Our Location</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Mumbai, India</p>
+                    <p><i class="fas fa-clock"></i> 24x7 Operations</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> FeedAll. All rights reserved.</p>
+                <p class="made-with">Made with <i class="fas fa-heart"></i> for India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="script.js"></script>
+</body>
+</html>
